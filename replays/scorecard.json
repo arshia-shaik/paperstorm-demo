@@ -1,0 +1,7135 @@
+{
+  "generated_at": "2026-12-18T00:29:07+00:00",
+  "oracle_ocr": {
+    "summary": {
+      "cases": 20,
+      "pages": 6407,
+      "classify": {
+        "accuracy": 0.9988,
+        "per_type": {
+          "blank": {
+            "accuracy": 1.0,
+            "pages": 66
+          },
+          "consult_note": {
+            "accuracy": 1.0,
+            "pages": 30
+          },
+          "cover_sheet": {
+            "accuracy": 1.0,
+            "pages": 20
+          },
+          "deposition": {
+            "accuracy": 1.0,
+            "pages": 2359
+          },
+          "er_note": {
+            "accuracy": 1.0,
+            "pages": 101
+          },
+          "fax_cover": {
+            "accuracy": 1.0,
+            "pages": 101
+          },
+          "imaging_report": {
+            "accuracy": 1.0,
+            "pages": 79
+          },
+          "pharmacy_log": {
+            "accuracy": 1.0,
+            "pages": 89
+          },
+          "privacy_notice": {
+            "accuracy": 1.0,
+            "pages": 89
+          },
+          "progress_report": {
+            "accuracy": 1.0,
+            "pages": 1717
+          },
+          "pt_note": {
+            "accuracy": 0.9965,
+            "pages": 1714
+          },
+          "urgent_care_note": {
+            "accuracy": 0.9524,
+            "pages": 42
+          }
+        },
+        "junk": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 256,
+          "fp": 0,
+          "fn": 0
+        },
+        "top_confusions": {
+          "pt_note -> deposition": 3,
+          "pt_note -> pharmacy_log": 2,
+          "pt_note -> consult_note": 1,
+          "urgent_care_note -> pharmacy_log": 1,
+          "urgent_care_note -> imaging_report": 1
+        }
+      },
+      "dedupe": {
+        "baseline_exact_hash": {
+          "precision": 1.0,
+          "recall": 0.0167,
+          "f1": 0.0329,
+          "tp": 71,
+          "fp": 0,
+          "fn": 4171
+        },
+        "main": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4242,
+          "fp": 0,
+          "fn": 0,
+          "recall_exact": 1.0,
+          "recall_near": 1.0
+        },
+        "ablation_no_date_guard": {
+          "precision": 0.8132,
+          "recall": 0.8654,
+          "f1": 0.8385,
+          "tp": 3671,
+          "fp": 843,
+          "fn": 571
+        },
+        "ablation_no_page_guard": {
+          "precision": 0.9934,
+          "recall": 0.9946,
+          "f1": 0.994,
+          "tp": 4219,
+          "fp": 28,
+          "fn": 23
+        }
+      },
+      "segment": {
+        "precision": 0.9475,
+        "recall": 0.9967,
+        "f1": 0.9715,
+        "tp": 596,
+        "fp": 33,
+        "fn": 2,
+        "documents_exact": 0.9451
+      },
+      "seconds_per_1000_pages": 75.5
+    },
+    "cases": [
+      {
+        "case": "eval_01_lumbar_strain",
+        "pages": 321,
+        "seconds": 27.1,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 96
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 91
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 104
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 13,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0189,
+            "f1": 0.037,
+            "tp": 4,
+            "fp": 0,
+            "fn": 208,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 212,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8514,
+            "recall": 0.8915,
+            "f1": 0.871,
+            "tp": 189,
+            "fp": 33,
+            "fn": 23,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8894
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 212,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9677,
+          "recall": 1.0,
+          "f1": 0.9836,
+          "tp": 30,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9667,
+          "documents_predicted": 31,
+          "documents_gold": 30
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 25041,
+            "avg_ms": 78.0
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 9,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 162,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 308,
+            "total_ms": 1688,
+            "avg_ms": 5.5
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 6,
+            "avg_ms": 6.4
+          }
+        }
+      },
+      {
+        "case": "eval_02_shoulder_surgery",
+        "pages": 320,
+        "seconds": 27.2,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 96
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 130
+            },
+            "pt_note": {
+              "accuracy": 0.9818,
+              "pages": 55
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "pt_note -> consult_note": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0246,
+            "f1": 0.0481,
+            "tp": 5,
+            "fp": 0,
+            "fn": 198,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 203,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7628,
+            "recall": 0.8079,
+            "f1": 0.7847,
+            "tp": 164,
+            "fp": 51,
+            "fn": 39,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.803
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 203,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.8947,
+          "recall": 1.0,
+          "f1": 0.9444,
+          "tp": 34,
+          "fp": 4,
+          "fn": 0,
+          "documents_exact": 0.8824,
+          "documents_predicted": 38,
+          "documents_gold": 34
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 25050,
+            "avg_ms": 78.3
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 9,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 187,
+            "avg_ms": 0.6
+          },
+          "dedupe": {
+            "pages": 306,
+            "total_ms": 1782,
+            "avg_ms": 5.8
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 8,
+            "avg_ms": 8.5
+          }
+        }
+      },
+      {
+        "case": "eval_03_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 27.0,
+        "classify": {
+          "accuracy": 0.9938,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 125
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 108
+            },
+            "pt_note": {
+              "accuracy": 0.9839,
+              "pages": 62
+            },
+            "urgent_care_note": {
+              "accuracy": 0.75,
+              "pages": 4
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "urgent_care_note -> pharmacy_log": 1,
+            "pt_note -> pharmacy_log": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0135,
+            "f1": 0.0265,
+            "tp": 3,
+            "fp": 0,
+            "fn": 220,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 223,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7637,
+            "recall": 0.8117,
+            "f1": 0.787,
+            "tp": 181,
+            "fp": 56,
+            "fn": 42,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8091
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9865,
+            "recall": 0.9865,
+            "f1": 0.9865,
+            "tp": 220,
+            "fp": 3,
+            "fn": 3,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9864
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9259,
+          "recall": 1.0,
+          "f1": 0.9615,
+          "tp": 25,
+          "fp": 2,
+          "fn": 0,
+          "documents_exact": 0.92,
+          "documents_predicted": 27,
+          "documents_gold": 25
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 24857,
+            "avg_ms": 77.7
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 9,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 180,
+            "avg_ms": 0.6
+          },
+          "dedupe": {
+            "pages": 309,
+            "total_ms": 1814,
+            "avg_ms": 5.9
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 7.1
+          }
+        }
+      },
+      {
+        "case": "eval_04_lumbar_strain",
+        "pages": 321,
+        "seconds": 27.2,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 157
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 85
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 46
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0284,
+            "f1": 0.0553,
+            "tp": 6,
+            "fp": 0,
+            "fn": 205,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 211,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8251,
+            "recall": 0.872,
+            "f1": 0.8479,
+            "tp": 184,
+            "fp": 39,
+            "fn": 27,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8683
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 211,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.9677,
+          "tp": 30,
+          "fp": 2,
+          "fn": 0,
+          "documents_exact": 0.9333,
+          "documents_predicted": 32,
+          "documents_gold": 30
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 25099,
+            "avg_ms": 78.2
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 10,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 188,
+            "avg_ms": 0.6
+          },
+          "dedupe": {
+            "pages": 307,
+            "total_ms": 1789,
+            "avg_ms": 5.8
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 6,
+            "avg_ms": 6.3
+          }
+        }
+      },
+      {
+        "case": "eval_05_shoulder_surgery",
+        "pages": 320,
+        "seconds": 24.6,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 156
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 72
+            },
+            "pt_note": {
+              "accuracy": 0.9859,
+              "pages": 71
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "pt_note -> deposition": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0049,
+            "f1": 0.0097,
+            "tp": 1,
+            "fp": 0,
+            "fn": 205,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 206,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8,
+            "recall": 0.8738,
+            "f1": 0.8353,
+            "tp": 180,
+            "fp": 45,
+            "fn": 26,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8732
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 206,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9714,
+          "recall": 1.0,
+          "f1": 0.9855,
+          "tp": 34,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9706,
+          "documents_predicted": 35,
+          "documents_gold": 34
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 22734,
+            "avg_ms": 71.0
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 9,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 162,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 309,
+            "total_ms": 1563,
+            "avg_ms": 5.1
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 8,
+            "avg_ms": 8.1
+          }
+        }
+      },
+      {
+        "case": "eval_06_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 24.9,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 95
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 161
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 22
+            },
+            "urgent_care_note": {
+              "accuracy": 0.9167,
+              "pages": 12
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 17,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "urgent_care_note -> imaging_report": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0184,
+            "f1": 0.0362,
+            "tp": 4,
+            "fp": 0,
+            "fn": 213,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 217,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.75,
+            "recall": 0.8018,
+            "f1": 0.7751,
+            "tp": 174,
+            "fp": 58,
+            "fn": 43,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7981
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9862,
+            "recall": 0.9908,
+            "f1": 0.9885,
+            "tp": 215,
+            "fp": 3,
+            "fn": 2,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9906
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9231,
+          "recall": 0.96,
+          "f1": 0.9412,
+          "tp": 24,
+          "fp": 2,
+          "fn": 1,
+          "documents_exact": 0.92,
+          "documents_predicted": 26,
+          "documents_gold": 25
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 23126,
+            "avg_ms": 72.3
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 8,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 147,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 303,
+            "total_ms": 1517,
+            "avg_ms": 5.0
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 8,
+            "avg_ms": 7.9
+          }
+        }
+      },
+      {
+        "case": "eval_07_lumbar_strain",
+        "pages": 320,
+        "seconds": 24.7,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 125
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 80
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 88
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0141,
+            "f1": 0.0278,
+            "tp": 3,
+            "fp": 0,
+            "fn": 210,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 213,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.815,
+            "recall": 0.8685,
+            "f1": 0.8409,
+            "tp": 185,
+            "fp": 42,
+            "fn": 28,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8667
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 213,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9677,
+          "recall": 1.0,
+          "f1": 0.9836,
+          "tp": 30,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9667,
+          "documents_predicted": 31,
+          "documents_gold": 30
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 22935,
+            "avg_ms": 71.7
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 8,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 134,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 309,
+            "total_ms": 1504,
+            "avg_ms": 4.9
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 8,
+            "avg_ms": 8.4
+          }
+        }
+      },
+      {
+        "case": "eval_08_shoulder_surgery",
+        "pages": 321,
+        "seconds": 24.8,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 127
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 36
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 127
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0193,
+            "f1": 0.0379,
+            "tp": 4,
+            "fp": 0,
+            "fn": 203,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 207,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8784,
+            "recall": 0.942,
+            "f1": 0.9091,
+            "tp": 195,
+            "fp": 27,
+            "fn": 12,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9409
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9808,
+            "recall": 0.9855,
+            "f1": 0.9831,
+            "tp": 204,
+            "fp": 4,
+            "fn": 3,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9852
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9714,
+          "recall": 1.0,
+          "f1": 0.9855,
+          "tp": 34,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9706,
+          "documents_predicted": 35,
+          "documents_gold": 34
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 23109,
+            "avg_ms": 72.0
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 8,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 124,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 310,
+            "total_ms": 1474,
+            "avg_ms": 4.8
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 6.6
+          }
+        }
+      },
+      {
+        "case": "eval_09_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 22.8,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 158
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 77
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 51
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 13,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0271,
+            "f1": 0.0529,
+            "tp": 6,
+            "fp": 0,
+            "fn": 215,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 221,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8504,
+            "recall": 0.9005,
+            "f1": 0.8747,
+            "tp": 199,
+            "fp": 35,
+            "fn": 22,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8977
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9955,
+            "recall": 0.9955,
+            "f1": 0.9955,
+            "tp": 220,
+            "fp": 1,
+            "fn": 1,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9953
+            }
+          }
+        },
+        "segment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "documents_exact": 1.0,
+          "documents_predicted": 25,
+          "documents_gold": 25
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 20777,
+            "avg_ms": 64.9
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 150,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 307,
+            "total_ms": 1717,
+            "avg_ms": 5.6
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 7.3
+          }
+        }
+      },
+      {
+        "case": "eval_10_lumbar_strain",
+        "pages": 321,
+        "seconds": 22.9,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 95
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 103
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 105
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 7,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0183,
+            "f1": 0.036,
+            "tp": 4,
+            "fp": 0,
+            "fn": 214,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 218,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8158,
+            "recall": 0.8532,
+            "f1": 0.8341,
+            "tp": 186,
+            "fp": 42,
+            "fn": 32,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8505
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9863,
+            "recall": 0.9908,
+            "f1": 0.9886,
+            "tp": 216,
+            "fp": 3,
+            "fn": 2,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9907
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9677,
+          "recall": 1.0,
+          "f1": 0.9836,
+          "tp": 30,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9667,
+          "documents_predicted": 31,
+          "documents_gold": 30
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 20869,
+            "avg_ms": 65.0
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 159,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 314,
+            "total_ms": 1699,
+            "avg_ms": 5.4
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 7.0
+          }
+        }
+      },
+      {
+        "case": "eval_11_shoulder_surgery",
+        "pages": 320,
+        "seconds": 22.3,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 127
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 9
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 60
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 91
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 18,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0201,
+            "f1": 0.0394,
+            "tp": 4,
+            "fp": 0,
+            "fn": 195,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 199,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8426,
+            "recall": 0.9146,
+            "f1": 0.8771,
+            "tp": 182,
+            "fp": 34,
+            "fn": 17,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9128
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.995,
+            "recall": 0.995,
+            "f1": 0.995,
+            "tp": 198,
+            "fp": 1,
+            "fn": 1,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9949
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9714,
+          "recall": 1.0,
+          "f1": 0.9855,
+          "tp": 34,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9706,
+          "documents_predicted": 35,
+          "documents_gold": 34
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 20448,
+            "avg_ms": 63.9
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 156,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 302,
+            "total_ms": 1601,
+            "avg_ms": 5.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 9,
+            "avg_ms": 8.9
+          }
+        }
+      },
+      {
+        "case": "eval_12_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 22.4,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 125
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 60
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 98
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 14,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0045,
+            "f1": 0.009,
+            "tp": 1,
+            "fp": 0,
+            "fn": 219,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 220,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8291,
+            "recall": 0.8818,
+            "f1": 0.8546,
+            "tp": 194,
+            "fp": 40,
+            "fn": 26,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8813
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9909,
+            "recall": 0.9909,
+            "f1": 0.9909,
+            "tp": 218,
+            "fp": 2,
+            "fn": 2,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9909
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9615,
+          "recall": 1.0,
+          "f1": 0.9804,
+          "tp": 25,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.96,
+          "documents_predicted": 26,
+          "documents_gold": 25
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 20359,
+            "avg_ms": 63.6
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 155,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 306,
+            "total_ms": 1616,
+            "avg_ms": 5.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 6,
+            "avg_ms": 6.4
+          }
+        }
+      },
+      {
+        "case": "eval_13_lumbar_strain",
+        "pages": 320,
+        "seconds": 23.6,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 9
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 94
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 76
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 120
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0098,
+            "f1": 0.0193,
+            "tp": 2,
+            "fp": 0,
+            "fn": 203,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 205,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7692,
+            "recall": 0.8293,
+            "f1": 0.7981,
+            "tp": 170,
+            "fp": 51,
+            "fn": 35,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8276
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 205,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9677,
+          "recall": 1.0,
+          "f1": 0.9836,
+          "tp": 30,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9667,
+          "documents_predicted": 31,
+          "documents_gold": 30
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 22137,
+            "avg_ms": 69.2
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 8,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 125,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 301,
+            "total_ms": 1225,
+            "avg_ms": 4.1
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 7.3
+          }
+        }
+      },
+      {
+        "case": "eval_14_shoulder_surgery",
+        "pages": 320,
+        "seconds": 23.7,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 97
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 12
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 88
+            },
+            "pt_note": {
+              "accuracy": 0.9894,
+              "pages": 94
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 12,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "pt_note -> deposition": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0341,
+            "f1": 0.066,
+            "tp": 7,
+            "fp": 0,
+            "fn": 198,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 205,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8165,
+            "recall": 0.8683,
+            "f1": 0.8416,
+            "tp": 178,
+            "fp": 40,
+            "fn": 27,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8636
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 205,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9444,
+          "recall": 1.0,
+          "f1": 0.9714,
+          "tp": 34,
+          "fp": 2,
+          "fn": 0,
+          "documents_exact": 0.9412,
+          "documents_predicted": 36,
+          "documents_gold": 34
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 22096,
+            "avg_ms": 69.0
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 8,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 128,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 308,
+            "total_ms": 1328,
+            "avg_ms": 4.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 6,
+            "avg_ms": 6.4
+          }
+        }
+      },
+      {
+        "case": "eval_15_cumulative_trauma_wrist",
+        "pages": 321,
+        "seconds": 23.7,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 156
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 51
+            },
+            "pt_note": {
+              "accuracy": 0.9899,
+              "pages": 99
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 7,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "pt_note -> deposition": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0044,
+            "f1": 0.0087,
+            "tp": 1,
+            "fp": 0,
+            "fn": 227,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 228,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.9046,
+            "recall": 0.9561,
+            "f1": 0.9296,
+            "tp": 218,
+            "fp": 23,
+            "fn": 10,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9559
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9782,
+            "recall": 0.9825,
+            "f1": 0.9803,
+            "tp": 224,
+            "fp": 5,
+            "fn": 4,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9824
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9259,
+          "recall": 1.0,
+          "f1": 0.9615,
+          "tp": 25,
+          "fp": 2,
+          "fn": 0,
+          "documents_exact": 0.92,
+          "documents_predicted": 27,
+          "documents_gold": 25
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 22062,
+            "avg_ms": 68.7
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 8,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 107,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 314,
+            "total_ms": 1383,
+            "avg_ms": 4.4
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 7.4
+          }
+        }
+      },
+      {
+        "case": "eval_16_lumbar_strain",
+        "pages": 320,
+        "seconds": 23.6,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 157
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 74
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 58
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 8,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0185,
+            "f1": 0.0364,
+            "tp": 4,
+            "fp": 0,
+            "fn": 212,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 216,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8628,
+            "recall": 0.9028,
+            "f1": 0.8824,
+            "tp": 195,
+            "fp": 31,
+            "fn": 21,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9009
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9815,
+            "recall": 0.9815,
+            "f1": 0.9815,
+            "tp": 212,
+            "fp": 4,
+            "fn": 4,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9811
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9677,
+          "recall": 1.0,
+          "f1": 0.9836,
+          "tp": 30,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9667,
+          "documents_predicted": 31,
+          "documents_gold": 30
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 21861,
+            "avg_ms": 68.3
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 123,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 312,
+            "total_ms": 1432,
+            "avg_ms": 4.6
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 7.4
+          }
+        }
+      },
+      {
+        "case": "eval_17_shoulder_surgery",
+        "pages": 321,
+        "seconds": 22.8,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 62
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 13
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 108
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 109
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 16,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0248,
+            "f1": 0.0483,
+            "tp": 5,
+            "fp": 0,
+            "fn": 197,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 202,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.713,
+            "recall": 0.7624,
+            "f1": 0.7368,
+            "tp": 154,
+            "fp": 62,
+            "fn": 48,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7563
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9901,
+            "recall": 0.995,
+            "f1": 0.9926,
+            "tp": 201,
+            "fp": 2,
+            "fn": 1,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9949
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.8718,
+          "recall": 1.0,
+          "f1": 0.9315,
+          "tp": 34,
+          "fp": 5,
+          "fn": 0,
+          "documents_exact": 0.8529,
+          "documents_predicted": 39,
+          "documents_gold": 34
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 20959,
+            "avg_ms": 65.3
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 185,
+            "avg_ms": 0.6
+          },
+          "dedupe": {
+            "pages": 305,
+            "total_ms": 1532,
+            "avg_ms": 5.0
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 6,
+            "avg_ms": 6.5
+          }
+        }
+      },
+      {
+        "case": "eval_18_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 22.8,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 125
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 120
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 50
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 16,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0046,
+            "f1": 0.0091,
+            "tp": 1,
+            "fp": 0,
+            "fn": 217,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 218,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8043,
+            "recall": 0.8486,
+            "f1": 0.8259,
+            "tp": 185,
+            "fp": 45,
+            "fn": 33,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8479
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 218,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9259,
+          "recall": 1.0,
+          "f1": 0.9615,
+          "tp": 25,
+          "fp": 2,
+          "fn": 0,
+          "documents_exact": 0.92,
+          "documents_predicted": 27,
+          "documents_gold": 25
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 20884,
+            "avg_ms": 65.3
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 8,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 191,
+            "avg_ms": 0.6
+          },
+          "dedupe": {
+            "pages": 304,
+            "total_ms": 1615,
+            "avg_ms": 5.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 7.4
+          }
+        }
+      },
+      {
+        "case": "eval_19_lumbar_strain",
+        "pages": 321,
+        "seconds": 23.0,
+        "classify": {
+          "accuracy": 1.0,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 155
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 31
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 121
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {}
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0091,
+            "f1": 0.018,
+            "tp": 2,
+            "fp": 0,
+            "fn": 218,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 220,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.9313,
+            "recall": 0.9864,
+            "f1": 0.9581,
+            "tp": 217,
+            "fp": 16,
+            "fn": 3,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.9862
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 220,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9677,
+          "recall": 1.0,
+          "f1": 0.9836,
+          "tp": 30,
+          "fp": 1,
+          "fn": 0,
+          "documents_exact": 0.9667,
+          "documents_predicted": 31,
+          "documents_gold": 30
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 21207,
+            "avg_ms": 66.1
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 143,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 316,
+            "total_ms": 1485,
+            "avg_ms": 4.7
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 6,
+            "avg_ms": 6.4
+          }
+        }
+      },
+      {
+        "case": "eval_20_shoulder_surgery",
+        "pages": 320,
+        "seconds": 22.5,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 31
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 9
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 106
+            },
+            "pt_note": {
+              "accuracy": 0.993,
+              "pages": 143
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 19,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "pt_note -> pharmacy_log": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0202,
+            "f1": 0.0396,
+            "tp": 4,
+            "fp": 0,
+            "fn": 194,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 198,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.6589,
+            "recall": 0.7121,
+            "f1": 0.6845,
+            "tp": 141,
+            "fp": 73,
+            "fn": 57,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7062
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 198,
+            "fp": 0,
+            "fn": 0,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 1.0
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9429,
+          "recall": 0.9706,
+          "f1": 0.9565,
+          "tp": 33,
+          "fp": 2,
+          "fn": 1,
+          "documents_exact": 0.9412,
+          "documents_predicted": 35,
+          "documents_gold": 34
+        },
+        "ocr": null,
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 20944,
+            "avg_ms": 65.4
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 7,
+            "avg_ms": 0.0
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 154,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 301,
+            "total_ms": 1258,
+            "avg_ms": 4.2
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 10,
+            "avg_ms": 9.5
+          }
+        }
+      }
+    ]
+  },
+  "tesseract_x1": {
+    "summary": {
+      "cases": 20,
+      "pages": 6407,
+      "classify": {
+        "accuracy": 0.9872,
+        "per_type": {
+          "blank": {
+            "accuracy": 0.8333,
+            "pages": 66
+          },
+          "consult_note": {
+            "accuracy": 1.0,
+            "pages": 30
+          },
+          "cover_sheet": {
+            "accuracy": 1.0,
+            "pages": 20
+          },
+          "deposition": {
+            "accuracy": 0.9907,
+            "pages": 2359
+          },
+          "er_note": {
+            "accuracy": 0.9802,
+            "pages": 101
+          },
+          "fax_cover": {
+            "accuracy": 0.9208,
+            "pages": 101
+          },
+          "imaging_report": {
+            "accuracy": 0.9747,
+            "pages": 79
+          },
+          "pharmacy_log": {
+            "accuracy": 0.9438,
+            "pages": 89
+          },
+          "privacy_notice": {
+            "accuracy": 0.9775,
+            "pages": 89
+          },
+          "progress_report": {
+            "accuracy": 0.9965,
+            "pages": 1717
+          },
+          "pt_note": {
+            "accuracy": 0.9872,
+            "pages": 1714
+          },
+          "urgent_care_note": {
+            "accuracy": 0.9524,
+            "pages": 42
+          }
+        },
+        "junk": {
+          "precision": 0.9476,
+          "recall": 0.918,
+          "f1": 0.9325,
+          "tp": 235,
+          "fp": 13,
+          "fn": 21
+        },
+        "top_confusions": {
+          "pt_note -> blank": 10,
+          "deposition -> pt_note": 9,
+          "pt_note -> pharmacy_log": 8,
+          "blank -> progress_report": 7,
+          "deposition -> pharmacy_log": 5,
+          "deposition -> progress_report": 5,
+          "fax_cover -> pharmacy_log": 4,
+          "pharmacy_log -> deposition": 3
+        }
+      },
+      "dedupe": {
+        "baseline_exact_hash": {
+          "precision": 1.0,
+          "recall": 0.0167,
+          "f1": 0.0329,
+          "tp": 71,
+          "fp": 0,
+          "fn": 4171
+        },
+        "main": {
+          "precision": 0.9986,
+          "recall": 0.5111,
+          "f1": 0.6761,
+          "tp": 2168,
+          "fp": 3,
+          "fn": 2074,
+          "recall_exact": 1.0,
+          "recall_near": 0.5005
+        },
+        "ablation_no_date_guard": {
+          "precision": 0.8188,
+          "recall": 0.4847,
+          "f1": 0.6089,
+          "tp": 2056,
+          "fp": 455,
+          "fn": 2186
+        },
+        "ablation_no_page_guard": {
+          "precision": 0.9949,
+          "recall": 0.5104,
+          "f1": 0.6747,
+          "tp": 2165,
+          "fp": 11,
+          "fn": 2077
+        },
+        "variant_char5": {
+          "precision": 0.9976,
+          "recall": 0.5835,
+          "f1": 0.7363,
+          "tp": 2475,
+          "fp": 6,
+          "fn": 1767
+        }
+      },
+      "segment": {
+        "precision": 0.9426,
+        "recall": 0.7773,
+        "f1": 0.852,
+        "tp": 1166,
+        "fp": 71,
+        "fn": 334,
+        "documents_exact": 0.6482
+      },
+      "seconds_per_1000_pages": 1322.6,
+      "ocr": {
+        "cer_mean": 0.1373,
+        "pages": 6366,
+        "cer_by_noise": {
+          "clean": {
+            "cer_mean": 0.0695,
+            "pages": 374
+          },
+          "fax": {
+            "cer_mean": 0.2355,
+            "pages": 2055
+          },
+          "photocopy": {
+            "cer_mean": 0.0931,
+            "pages": 1759
+          },
+          "rotated": {
+            "cer_mean": 0.2742,
+            "pages": 172
+          },
+          "scan": {
+            "cer_mean": 0.0921,
+            "pages": 2178
+          }
+        },
+        "rotation_detected": 0.385
+      }
+    },
+    "cases": [
+      {
+        "case": "eval_01_lumbar_strain",
+        "pages": 321,
+        "seconds": 379.9,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 96
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 91
+            },
+            "pt_note": {
+              "accuracy": 0.9904,
+              "pages": 104
+            }
+          },
+          "junk": {
+            "precision": 0.9286,
+            "recall": 1.0,
+            "f1": 0.963,
+            "tp": 13,
+            "fp": 1,
+            "fn": 0
+          },
+          "top_confusions": {
+            "pt_note -> blank": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0189,
+            "f1": 0.037,
+            "tp": 4,
+            "fp": 0,
+            "fn": 208,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.6274,
+            "f1": 0.771,
+            "tp": 133,
+            "fp": 0,
+            "fn": 79,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6202
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8514,
+            "recall": 0.5943,
+            "f1": 0.7,
+            "tp": 126,
+            "fp": 22,
+            "fn": 86,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5865
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.6274,
+            "f1": 0.771,
+            "tp": 133,
+            "fp": 0,
+            "fn": 79,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6202
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.783,
+            "f1": 0.8783,
+            "tp": 166,
+            "fp": 0,
+            "fn": 46,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7788
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.971,
+          "recall": 0.8481,
+          "f1": 0.9054,
+          "tp": 67,
+          "fp": 2,
+          "fn": 12,
+          "documents_exact": 0.7342,
+          "documents_predicted": 69,
+          "documents_gold": 79
+        },
+        "ocr": {
+          "cer_mean": 0.0959,
+          "pages": 320,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0038,
+              "pages": 31
+            },
+            "fax": {
+              "cer_mean": 0.1628,
+              "pages": 55
+            },
+            "photocopy": {
+              "cer_mean": 0.0895,
+              "pages": 167
+            },
+            "rotated": {
+              "cer_mean": 0.1668,
+              "pages": 10
+            },
+            "scan": {
+              "cer_mean": 0.0996,
+              "pages": 67
+            }
+          },
+          "rotation_detected": 0.4
+        },
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 19711,
+            "avg_ms": 61.4
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 358963,
+            "avg_ms": 1118.3
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 95,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 307,
+            "total_ms": 929,
+            "avg_ms": 3.0
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 11,
+            "avg_ms": 11.3
+          }
+        }
+      },
+      {
+        "case": "eval_02_shoulder_surgery",
+        "pages": 320,
+        "seconds": 487.4,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9844,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 96
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            },
+            "fax_cover": {
+              "accuracy": 0.8571,
+              "pages": 7
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 130
+            },
+            "pt_note": {
+              "accuracy": 0.9273,
+              "pages": 55
+            }
+          },
+          "junk": {
+            "precision": 0.8125,
+            "recall": 0.9286,
+            "f1": 0.8667,
+            "tp": 13,
+            "fp": 3,
+            "fn": 1
+          },
+          "top_confusions": {
+            "pt_note -> blank": 3,
+            "pt_note -> consult_note": 1,
+            "fax_cover -> pharmacy_log": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0246,
+            "f1": 0.0481,
+            "tp": 5,
+            "fp": 0,
+            "fn": 198,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 0.9688,
+            "recall": 0.3054,
+            "f1": 0.4644,
+            "tp": 62,
+            "fp": 2,
+            "fn": 141,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.2879
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7831,
+            "recall": 0.3202,
+            "f1": 0.4545,
+            "tp": 65,
+            "fp": 18,
+            "fn": 138,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.303
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9688,
+            "recall": 0.3054,
+            "f1": 0.4644,
+            "tp": 62,
+            "fp": 2,
+            "fn": 141,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.2879
+            }
+          },
+          "variant_char5": {
+            "precision": 0.9615,
+            "recall": 0.3695,
+            "f1": 0.5338,
+            "tp": 75,
+            "fp": 3,
+            "fn": 128,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3535
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9286,
+          "recall": 0.7471,
+          "f1": 0.828,
+          "tp": 65,
+          "fp": 5,
+          "fn": 22,
+          "documents_exact": 0.6322,
+          "documents_predicted": 70,
+          "documents_gold": 87
+        },
+        "ocr": {
+          "cer_mean": 0.1455,
+          "pages": 318,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0013,
+              "pages": 2
+            },
+            "fax": {
+              "cer_mean": 0.2142,
+              "pages": 140
+            },
+            "photocopy": {
+              "cer_mean": 0.0772,
+              "pages": 82
+            },
+            "rotated": {
+              "cer_mean": 0.1788,
+              "pages": 11
+            },
+            "scan": {
+              "cer_mean": 0.106,
+              "pages": 94
+            }
+          },
+          "rotation_detected": 0.5455
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 18524,
+            "avg_ms": 57.9
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 467683,
+            "avg_ms": 1461.5
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 109,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 304,
+            "total_ms": 919,
+            "avg_ms": 3.0
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 12,
+            "avg_ms": 11.7
+          }
+        }
+      },
+      {
+        "case": "eval_03_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 407.4,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9906,
+          "per_type": {
+            "blank": {
+              "accuracy": 0.5,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 125
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 108
+            },
+            "pt_note": {
+              "accuracy": 0.9839,
+              "pages": 62
+            },
+            "urgent_care_note": {
+              "accuracy": 0.75,
+              "pages": 4
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.9091,
+            "f1": 0.9524,
+            "tp": 10,
+            "fp": 0,
+            "fn": 1
+          },
+          "top_confusions": {
+            "urgent_care_note -> pharmacy_log": 1,
+            "pt_note -> pharmacy_log": 1,
+            "blank -> progress_report": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0135,
+            "f1": 0.0265,
+            "tp": 3,
+            "fp": 0,
+            "fn": 220,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.5247,
+            "f1": 0.6882,
+            "tp": 117,
+            "fp": 0,
+            "fn": 106,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5182
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7481,
+            "recall": 0.4529,
+            "f1": 0.5642,
+            "tp": 101,
+            "fp": 34,
+            "fn": 122,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4455
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9915,
+            "recall": 0.5247,
+            "f1": 0.6862,
+            "tp": 117,
+            "fp": 1,
+            "fn": 106,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5182
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.5964,
+            "f1": 0.7472,
+            "tp": 133,
+            "fp": 0,
+            "fn": 90,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5909
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.8413,
+          "recall": 0.7465,
+          "f1": 0.791,
+          "tp": 53,
+          "fp": 10,
+          "fn": 18,
+          "documents_exact": 0.5634,
+          "documents_predicted": 63,
+          "documents_gold": 71
+        },
+        "ocr": {
+          "cer_mean": 0.1414,
+          "pages": 319,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.091,
+              "pages": 56
+            },
+            "fax": {
+              "cer_mean": 0.255,
+              "pages": 108
+            },
+            "photocopy": {
+              "cer_mean": 0.0885,
+              "pages": 132
+            },
+            "rotated": {
+              "cer_mean": 0.3789,
+              "pages": 7
+            },
+            "scan": {
+              "cer_mean": 0.034,
+              "pages": 23
+            }
+          },
+          "rotation_detected": 0.1429
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 19422,
+            "avg_ms": 60.7
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 386768,
+            "avg_ms": 1208.6
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 98,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 310,
+            "total_ms": 989,
+            "avg_ms": 3.2
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 11,
+            "avg_ms": 11.5
+          }
+        }
+      },
+      {
+        "case": "eval_04_lumbar_strain",
+        "pages": 321,
+        "seconds": 440.0,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9907,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 157
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 0.6667,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "pharmacy_log": {
+              "accuracy": 0.8571,
+              "pages": 7
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 85
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 46
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231,
+            "tp": 12,
+            "fp": 0,
+            "fn": 2
+          },
+          "top_confusions": {
+            "fax_cover -> imaging_report": 1,
+            "fax_cover -> deposition": 1,
+            "pharmacy_log -> deposition": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0284,
+            "f1": 0.0553,
+            "tp": 6,
+            "fp": 0,
+            "fn": 205,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.564,
+            "f1": 0.7212,
+            "tp": 119,
+            "fp": 0,
+            "fn": 92,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5512
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.9048,
+            "recall": 0.5403,
+            "f1": 0.6766,
+            "tp": 114,
+            "fp": 12,
+            "fn": 97,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5268
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.564,
+            "f1": 0.7212,
+            "tp": 119,
+            "fp": 0,
+            "fn": 92,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5512
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.6066,
+            "f1": 0.7552,
+            "tp": 128,
+            "fp": 0,
+            "fn": 83,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5951
+            }
+          }
+        },
+        "segment": {
+          "precision": 1.0,
+          "recall": 0.7969,
+          "f1": 0.887,
+          "tp": 51,
+          "fp": 0,
+          "fn": 13,
+          "documents_exact": 0.7031,
+          "documents_predicted": 51,
+          "documents_gold": 64
+        },
+        "ocr": {
+          "cer_mean": 0.18,
+          "pages": 319,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0028,
+              "pages": 1
+            },
+            "fax": {
+              "cer_mean": 0.2836,
+              "pages": 113
+            },
+            "photocopy": {
+              "cer_mean": 0.1063,
+              "pages": 134
+            },
+            "rotated": {
+              "cer_mean": 0.336,
+              "pages": 9
+            },
+            "scan": {
+              "cer_mean": 0.1567,
+              "pages": 71
+            }
+          },
+          "rotation_detected": 0.7778
+        },
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 18423,
+            "avg_ms": 57.4
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 420190,
+            "avg_ms": 1309.0
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 142,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 309,
+            "total_ms": 1013,
+            "avg_ms": 3.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 15,
+            "avg_ms": 14.6
+          }
+        }
+      },
+      {
+        "case": "eval_05_shoulder_surgery",
+        "pages": 320,
+        "seconds": 411.0,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9938,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 156
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "privacy_notice": {
+              "accuracy": 0.8571,
+              "pages": 7
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 72
+            },
+            "pt_note": {
+              "accuracy": 0.9859,
+              "pages": 71
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.9091,
+            "f1": 0.9524,
+            "tp": 10,
+            "fp": 0,
+            "fn": 1
+          },
+          "top_confusions": {
+            "pt_note -> deposition": 1,
+            "privacy_notice -> deposition": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0049,
+            "f1": 0.0097,
+            "tp": 1,
+            "fp": 0,
+            "fn": 205,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.5485,
+            "f1": 0.7085,
+            "tp": 113,
+            "fp": 0,
+            "fn": 93,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5463
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7803,
+            "recall": 0.5,
+            "f1": 0.6095,
+            "tp": 103,
+            "fp": 29,
+            "fn": 103,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4976
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.5485,
+            "f1": 0.7085,
+            "tp": 113,
+            "fp": 0,
+            "fn": 93,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5463
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.6019,
+            "f1": 0.7515,
+            "tp": 124,
+            "fp": 0,
+            "fn": 82,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9821,
+          "recall": 0.7971,
+          "f1": 0.88,
+          "tp": 55,
+          "fp": 1,
+          "fn": 14,
+          "documents_exact": 0.6522,
+          "documents_predicted": 56,
+          "documents_gold": 69
+        },
+        "ocr": {
+          "cer_mean": 0.1527,
+          "pages": 318,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0037,
+              "pages": 34
+            },
+            "fax": {
+              "cer_mean": 0.2261,
+              "pages": 118
+            },
+            "photocopy": {
+              "cer_mean": 0.129,
+              "pages": 85
+            },
+            "rotated": {
+              "cer_mean": 0.3091,
+              "pages": 7
+            },
+            "scan": {
+              "cer_mean": 0.1333,
+              "pages": 81
+            }
+          },
+          "rotation_detected": 0.2857
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 18972,
+            "avg_ms": 59.3
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 390789,
+            "avg_ms": 1221.2
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 97,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 310,
+            "total_ms": 1024,
+            "avg_ms": 3.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 12,
+            "avg_ms": 11.9
+          }
+        }
+      },
+      {
+        "case": "eval_06_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 454.1,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9812,
+          "per_type": {
+            "blank": {
+              "accuracy": 0.5,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 95
+            },
+            "fax_cover": {
+              "accuracy": 0.8,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 0.8333,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "progress_report": {
+              "accuracy": 0.9938,
+              "pages": 161
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 22
+            },
+            "urgent_care_note": {
+              "accuracy": 0.9167,
+              "pages": 12
+            }
+          },
+          "junk": {
+            "precision": 0.9333,
+            "recall": 0.8235,
+            "f1": 0.875,
+            "tp": 14,
+            "fp": 1,
+            "fn": 3
+          },
+          "top_confusions": {
+            "blank -> progress_report": 2,
+            "fax_cover -> pharmacy_log": 1,
+            "progress_report -> blank": 1,
+            "pharmacy_log -> imaging_report": 1,
+            "urgent_care_note -> imaging_report": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0184,
+            "f1": 0.0362,
+            "tp": 4,
+            "fp": 0,
+            "fn": 213,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.4793,
+            "f1": 0.648,
+            "tp": 104,
+            "fp": 0,
+            "fn": 113,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4695
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8125,
+            "recall": 0.4793,
+            "f1": 0.6029,
+            "tp": 104,
+            "fp": 24,
+            "fn": 113,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4695
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.981,
+            "recall": 0.4747,
+            "f1": 0.6398,
+            "tp": 103,
+            "fp": 2,
+            "fn": 114,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4648
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.5438,
+            "f1": 0.7045,
+            "tp": 118,
+            "fp": 0,
+            "fn": 99,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5352
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9833,
+          "recall": 0.7763,
+          "f1": 0.8676,
+          "tp": 59,
+          "fp": 1,
+          "fn": 17,
+          "documents_exact": 0.6579,
+          "documents_predicted": 60,
+          "documents_gold": 76
+        },
+        "ocr": {
+          "cer_mean": 0.1269,
+          "pages": 319,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0,
+              "pages": 1
+            },
+            "fax": {
+              "cer_mean": 0.2101,
+              "pages": 126
+            },
+            "photocopy": {
+              "cer_mean": 0.1372,
+              "pages": 45
+            },
+            "rotated": {
+              "cer_mean": 0.2104,
+              "pages": 8
+            },
+            "scan": {
+              "cer_mean": 0.0532,
+              "pages": 147
+            }
+          },
+          "rotation_detected": 0.5
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 18716,
+            "avg_ms": 58.5
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 433311,
+            "avg_ms": 1354.1
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 176,
+            "avg_ms": 0.5
+          },
+          "dedupe": {
+            "pages": 305,
+            "total_ms": 1692,
+            "avg_ms": 5.5
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 11,
+            "avg_ms": 11.1
+          }
+        }
+      },
+      {
+        "case": "eval_07_lumbar_strain",
+        "pages": 320,
+        "seconds": 449.6,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 125
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "imaging_report": {
+              "accuracy": 0.8,
+              "pages": 5
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 80
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 88
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 11,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "imaging_report -> er_note": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0141,
+            "f1": 0.0278,
+            "tp": 3,
+            "fp": 0,
+            "fn": 210,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.4038,
+            "f1": 0.5753,
+            "tp": 86,
+            "fp": 0,
+            "fn": 127,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3952
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8173,
+            "recall": 0.3991,
+            "f1": 0.5363,
+            "tp": 85,
+            "fp": 19,
+            "fn": 128,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3905
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.4038,
+            "f1": 0.5753,
+            "tp": 86,
+            "fp": 0,
+            "fn": 127,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3952
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.4695,
+            "f1": 0.639,
+            "tp": 100,
+            "fp": 0,
+            "fn": 113,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4619
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9615,
+          "recall": 0.6329,
+          "f1": 0.7634,
+          "tp": 50,
+          "fp": 2,
+          "fn": 29,
+          "documents_exact": 0.5063,
+          "documents_predicted": 52,
+          "documents_gold": 79
+        },
+        "ocr": {
+          "cer_mean": 0.175,
+          "pages": 320,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0013,
+              "pages": 2
+            },
+            "fax": {
+              "cer_mean": 0.239,
+              "pages": 163
+            },
+            "photocopy": {
+              "cer_mean": 0.1716,
+              "pages": 34
+            },
+            "rotated": {
+              "cer_mean": 0.5261,
+              "pages": 6
+            },
+            "scan": {
+              "cer_mean": 0.0927,
+              "pages": 121
+            }
+          },
+          "rotation_detected": 0.3333
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 18000,
+            "avg_ms": 56.3
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 430177,
+            "avg_ms": 1344.3
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 84,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 309,
+            "total_ms": 1227,
+            "avg_ms": 4.0
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 10,
+            "avg_ms": 10.5
+          }
+        }
+      },
+      {
+        "case": "eval_08_shoulder_surgery",
+        "pages": 321,
+        "seconds": 425.9,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9875,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 127
+            },
+            "er_note": {
+              "accuracy": 0.6667,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 0.8,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 0.8333,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 36
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 127
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.9091,
+            "f1": 0.9524,
+            "tp": 10,
+            "fp": 0,
+            "fn": 1
+          },
+          "top_confusions": {
+            "er_note -> pharmacy_log": 2,
+            "fax_cover -> cover_sheet": 1,
+            "imaging_report -> er_note": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0193,
+            "f1": 0.0379,
+            "tp": 4,
+            "fp": 0,
+            "fn": 203,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.4541,
+            "f1": 0.6246,
+            "tp": 94,
+            "fp": 0,
+            "fn": 113,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4433
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.9604,
+            "recall": 0.4686,
+            "f1": 0.6299,
+            "tp": 97,
+            "fp": 4,
+            "fn": 110,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4581
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.4541,
+            "f1": 0.6246,
+            "tp": 94,
+            "fp": 0,
+            "fn": 113,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4433
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.5411,
+            "f1": 0.7022,
+            "tp": 112,
+            "fp": 0,
+            "fn": 95,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.532
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9452,
+          "recall": 0.7667,
+          "f1": 0.8466,
+          "tp": 69,
+          "fp": 4,
+          "fn": 21,
+          "documents_exact": 0.6333,
+          "documents_predicted": 73,
+          "documents_gold": 90
+        },
+        "ocr": {
+          "cer_mean": 0.1785,
+          "pages": 320,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0014,
+              "pages": 1
+            },
+            "fax": {
+              "cer_mean": 0.2516,
+              "pages": 122
+            },
+            "photocopy": {
+              "cer_mean": 0.138,
+              "pages": 90
+            },
+            "rotated": {
+              "cer_mean": 0.4292,
+              "pages": 11
+            },
+            "scan": {
+              "cer_mean": 0.1309,
+              "pages": 107
+            }
+          },
+          "rotation_detected": 0.2727
+        },
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 20834,
+            "avg_ms": 64.9
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 403878,
+            "avg_ms": 1258.2
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 76,
+            "avg_ms": 0.2
+          },
+          "dedupe": {
+            "pages": 311,
+            "total_ms": 959,
+            "avg_ms": 3.1
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 12,
+            "avg_ms": 11.7
+          }
+        }
+      },
+      {
+        "case": "eval_09_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 387.6,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9969,
+          "per_type": {
+            "blank": {
+              "accuracy": 0.8571,
+              "pages": 7
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 158
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 77
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 51
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.9231,
+            "f1": 0.96,
+            "tp": 12,
+            "fp": 0,
+            "fn": 1
+          },
+          "top_confusions": {
+            "blank -> progress_report": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0271,
+            "f1": 0.0529,
+            "tp": 6,
+            "fp": 0,
+            "fn": 215,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.7647,
+            "f1": 0.8667,
+            "tp": 169,
+            "fp": 0,
+            "fn": 52,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7581
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8525,
+            "recall": 0.7059,
+            "f1": 0.7723,
+            "tp": 156,
+            "fp": 27,
+            "fn": 65,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6977
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.7647,
+            "f1": 0.8667,
+            "tp": 169,
+            "fp": 0,
+            "fn": 52,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7581
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.8326,
+            "f1": 0.9086,
+            "tp": 184,
+            "fp": 0,
+            "fn": 37,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8279
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9796,
+          "recall": 0.8889,
+          "f1": 0.932,
+          "tp": 48,
+          "fp": 1,
+          "fn": 6,
+          "documents_exact": 0.7963,
+          "documents_predicted": 49,
+          "documents_gold": 54
+        },
+        "ocr": {
+          "cer_mean": 0.1135,
+          "pages": 315,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0015,
+              "pages": 1
+            },
+            "fax": {
+              "cer_mean": 0.2247,
+              "pages": 24
+            },
+            "photocopy": {
+              "cer_mean": 0.13,
+              "pages": 91
+            },
+            "rotated": {
+              "cer_mean": 0.2782,
+              "pages": 5
+            },
+            "scan": {
+              "cer_mean": 0.0932,
+              "pages": 199
+            }
+          },
+          "rotation_detected": 0.4
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 19677,
+            "avg_ms": 61.5
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 366477,
+            "avg_ms": 1145.2
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 90,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 308,
+            "total_ms": 1163,
+            "avg_ms": 3.8
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 19,
+            "avg_ms": 18.7
+          }
+        }
+      },
+      {
+        "case": "eval_10_lumbar_strain",
+        "pages": 321,
+        "seconds": 418.1,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9907,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 95
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "privacy_notice": {
+              "accuracy": 0.5,
+              "pages": 2
+            },
+            "progress_report": {
+              "accuracy": 0.9903,
+              "pages": 103
+            },
+            "pt_note": {
+              "accuracy": 0.9905,
+              "pages": 105
+            }
+          },
+          "junk": {
+            "precision": 0.8571,
+            "recall": 0.8571,
+            "f1": 0.8571,
+            "tp": 6,
+            "fp": 1,
+            "fn": 1
+          },
+          "top_confusions": {
+            "progress_report -> deposition": 1,
+            "privacy_notice -> deposition": 1,
+            "pt_note -> blank": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0183,
+            "f1": 0.036,
+            "tp": 4,
+            "fp": 0,
+            "fn": 214,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.6514,
+            "f1": 0.7889,
+            "tp": 142,
+            "fp": 0,
+            "fn": 76,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6449
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8418,
+            "recall": 0.6101,
+            "f1": 0.7074,
+            "tp": 133,
+            "fp": 25,
+            "fn": 85,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6028
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.6514,
+            "f1": 0.7889,
+            "tp": 142,
+            "fp": 0,
+            "fn": 76,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6449
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.7248,
+            "f1": 0.8404,
+            "tp": 158,
+            "fp": 0,
+            "fn": 60,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7196
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9836,
+          "recall": 0.7595,
+          "f1": 0.8571,
+          "tp": 60,
+          "fp": 1,
+          "fn": 19,
+          "documents_exact": 0.5823,
+          "documents_predicted": 61,
+          "documents_gold": 79
+        },
+        "ocr": {
+          "cer_mean": 0.1063,
+          "pages": 319,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.1418,
+              "pages": 35
+            },
+            "fax": {
+              "cer_mean": 0.2307,
+              "pages": 53
+            },
+            "photocopy": {
+              "cer_mean": 0.0172,
+              "pages": 46
+            },
+            "rotated": {
+              "cer_mean": 0.1185,
+              "pages": 9
+            },
+            "scan": {
+              "cer_mean": 0.0861,
+              "pages": 185
+            }
+          },
+          "rotation_detected": 0.5556
+        },
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 19061,
+            "avg_ms": 59.4
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 397665,
+            "avg_ms": 1238.8
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 91,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 314,
+            "total_ms": 1134,
+            "avg_ms": 3.6
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 12,
+            "avg_ms": 11.8
+          }
+        }
+      },
+      {
+        "case": "eval_11_shoulder_surgery",
+        "pages": 320,
+        "seconds": 407.8,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9812,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.9764,
+              "pages": 127
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "fax_cover": {
+              "accuracy": 0.8333,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 9
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 60
+            },
+            "pt_note": {
+              "accuracy": 0.978,
+              "pages": 91
+            }
+          },
+          "junk": {
+            "precision": 0.8947,
+            "recall": 0.9444,
+            "f1": 0.9189,
+            "tp": 17,
+            "fp": 2,
+            "fn": 1
+          },
+          "top_confusions": {
+            "deposition -> pharmacy_log": 3,
+            "pt_note -> blank": 2,
+            "fax_cover -> pharmacy_log": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0201,
+            "f1": 0.0394,
+            "tp": 4,
+            "fp": 0,
+            "fn": 195,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.5879,
+            "f1": 0.7405,
+            "tp": 117,
+            "fp": 0,
+            "fn": 82,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5795
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7872,
+            "recall": 0.5578,
+            "f1": 0.6529,
+            "tp": 111,
+            "fp": 30,
+            "fn": 88,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5487
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.5879,
+            "f1": 0.7405,
+            "tp": 117,
+            "fp": 0,
+            "fn": 82,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5795
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.6734,
+            "f1": 0.8048,
+            "tp": 134,
+            "fp": 0,
+            "fn": 65,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6667
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.931,
+          "recall": 0.8308,
+          "f1": 0.878,
+          "tp": 54,
+          "fp": 4,
+          "fn": 11,
+          "documents_exact": 0.6769,
+          "documents_predicted": 58,
+          "documents_gold": 65
+        },
+        "ocr": {
+          "cer_mean": 0.1173,
+          "pages": 319,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.004,
+              "pages": 32
+            },
+            "fax": {
+              "cer_mean": 0.2172,
+              "pages": 63
+            },
+            "photocopy": {
+              "cer_mean": 0.1161,
+              "pages": 114
+            },
+            "rotated": {
+              "cer_mean": 0.328,
+              "pages": 10
+            },
+            "scan": {
+              "cer_mean": 0.0942,
+              "pages": 110
+            }
+          },
+          "rotation_detected": 0.5
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 18252,
+            "avg_ms": 57.0
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 387440,
+            "avg_ms": 1210.8
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 97,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 301,
+            "total_ms": 1801,
+            "avg_ms": 6.0
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 28,
+            "avg_ms": 27.6
+          }
+        }
+      },
+      {
+        "case": "eval_12_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 427.4,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9781,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.992,
+              "pages": 125
+            },
+            "fax_cover": {
+              "accuracy": 0.8333,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 0.9833,
+              "pages": 60
+            },
+            "pt_note": {
+              "accuracy": 0.9592,
+              "pages": 98
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            }
+          },
+          "junk": {
+            "precision": 0.9286,
+            "recall": 0.9286,
+            "f1": 0.9286,
+            "tp": 13,
+            "fp": 1,
+            "fn": 1
+          },
+          "top_confusions": {
+            "pt_note -> pharmacy_log": 4,
+            "deposition -> blank": 1,
+            "fax_cover -> deposition": 1,
+            "progress_report -> deposition": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0045,
+            "f1": 0.009,
+            "tp": 1,
+            "fp": 0,
+            "fn": 219,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.4909,
+            "f1": 0.6585,
+            "tp": 108,
+            "fp": 0,
+            "fn": 112,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4886
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.824,
+            "recall": 0.4682,
+            "f1": 0.5971,
+            "tp": 103,
+            "fp": 22,
+            "fn": 117,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4658
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.4909,
+            "f1": 0.6585,
+            "tp": 108,
+            "fp": 0,
+            "fn": 112,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4886
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.5773,
+            "f1": 0.732,
+            "tp": 127,
+            "fp": 0,
+            "fn": 93,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5753
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9636,
+          "recall": 0.7571,
+          "f1": 0.848,
+          "tp": 53,
+          "fp": 2,
+          "fn": 17,
+          "documents_exact": 0.6429,
+          "documents_predicted": 55,
+          "documents_gold": 70
+        },
+        "ocr": {
+          "cer_mean": 0.1676,
+          "pages": 317,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0044,
+              "pages": 1
+            },
+            "fax": {
+              "cer_mean": 0.2892,
+              "pages": 108
+            },
+            "photocopy": {
+              "cer_mean": 0.1033,
+              "pages": 74
+            },
+            "rotated": {
+              "cer_mean": 0.2623,
+              "pages": 9
+            },
+            "scan": {
+              "cer_mean": 0.1062,
+              "pages": 134
+            }
+          },
+          "rotation_detected": 0.5556
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 19607,
+            "avg_ms": 61.3
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 406370,
+            "avg_ms": 1269.9
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 105,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 306,
+            "total_ms": 1177,
+            "avg_ms": 3.8
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 11,
+            "avg_ms": 11.0
+          }
+        }
+      },
+      {
+        "case": "eval_13_lumbar_strain",
+        "pages": 320,
+        "seconds": 489.8,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9719,
+          "per_type": {
+            "blank": {
+              "accuracy": 0.6667,
+              "pages": 9
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.9574,
+              "pages": 94
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 76
+            },
+            "pt_note": {
+              "accuracy": 0.9833,
+              "pages": 120
+            }
+          },
+          "junk": {
+            "precision": 0.8889,
+            "recall": 0.8421,
+            "f1": 0.8649,
+            "tp": 16,
+            "fp": 2,
+            "fn": 3
+          },
+          "top_confusions": {
+            "deposition -> pt_note": 4,
+            "pt_note -> blank": 2,
+            "blank -> progress_report": 1,
+            "blank -> pharmacy_log": 1,
+            "blank -> pt_note": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0098,
+            "f1": 0.0193,
+            "tp": 2,
+            "fp": 0,
+            "fn": 203,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.3463,
+            "f1": 0.5145,
+            "tp": 71,
+            "fp": 0,
+            "fn": 134,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3399
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.6598,
+            "recall": 0.3122,
+            "f1": 0.4238,
+            "tp": 64,
+            "fp": 33,
+            "fn": 141,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3054
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.3463,
+            "f1": 0.5145,
+            "tp": 71,
+            "fp": 0,
+            "fn": 134,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3399
+            }
+          },
+          "variant_char5": {
+            "precision": 0.9882,
+            "recall": 0.4098,
+            "f1": 0.5793,
+            "tp": 84,
+            "fp": 1,
+            "fn": 121,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4039
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9429,
+          "recall": 0.7586,
+          "f1": 0.8408,
+          "tp": 66,
+          "fp": 4,
+          "fn": 21,
+          "documents_exact": 0.6322,
+          "documents_predicted": 70,
+          "documents_gold": 87
+        },
+        "ocr": {
+          "cer_mean": 0.1411,
+          "pages": 315,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0,
+              "pages": 2
+            },
+            "fax": {
+              "cer_mean": 0.2668,
+              "pages": 117
+            },
+            "photocopy": {
+              "cer_mean": 0.0158,
+              "pages": 78
+            },
+            "rotated": {
+              "cer_mean": 0.2614,
+              "pages": 9
+            },
+            "scan": {
+              "cer_mean": 0.1017,
+              "pages": 118
+            }
+          },
+          "rotation_detected": 0.1111
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 19955,
+            "avg_ms": 62.4
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 468029,
+            "avg_ms": 1462.6
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 234,
+            "avg_ms": 0.7
+          },
+          "dedupe": {
+            "pages": 302,
+            "total_ms": 1303,
+            "avg_ms": 4.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 15,
+            "avg_ms": 14.6
+          }
+        }
+      },
+      {
+        "case": "eval_14_shoulder_surgery",
+        "pages": 320,
+        "seconds": 427.6,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9906,
+          "per_type": {
+            "blank": {
+              "accuracy": 0.75,
+              "pages": 4
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 97
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 12
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 0.8,
+              "pages": 5
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 88
+            },
+            "pt_note": {
+              "accuracy": 0.9894,
+              "pages": 94
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.9167,
+            "f1": 0.9565,
+            "tp": 11,
+            "fp": 0,
+            "fn": 1
+          },
+          "top_confusions": {
+            "pt_note -> deposition": 1,
+            "pharmacy_log -> deposition": 1,
+            "blank -> progress_report": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0341,
+            "f1": 0.066,
+            "tp": 7,
+            "fp": 0,
+            "fn": 198,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.5659,
+            "f1": 0.7227,
+            "tp": 116,
+            "fp": 0,
+            "fn": 89,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5505
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8195,
+            "recall": 0.5317,
+            "f1": 0.645,
+            "tp": 109,
+            "fp": 24,
+            "fn": 96,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5152
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.5659,
+            "f1": 0.7227,
+            "tp": 116,
+            "fp": 0,
+            "fn": 89,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5505
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.6585,
+            "f1": 0.7941,
+            "tp": 135,
+            "fp": 0,
+            "fn": 70,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6465
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9565,
+          "recall": 0.8148,
+          "f1": 0.88,
+          "tp": 66,
+          "fp": 3,
+          "fn": 15,
+          "documents_exact": 0.6667,
+          "documents_predicted": 69,
+          "documents_gold": 81
+        },
+        "ocr": {
+          "cer_mean": 0.1107,
+          "pages": 318,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0027,
+              "pages": 1
+            },
+            "fax": {
+              "cer_mean": 0.1968,
+              "pages": 79
+            },
+            "photocopy": {
+              "cer_mean": 0.1057,
+              "pages": 129
+            },
+            "rotated": {
+              "cer_mean": 0.1996,
+              "pages": 15
+            },
+            "scan": {
+              "cer_mean": 0.055,
+              "pages": 109
+            }
+          },
+          "rotation_detected": 0.5333
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 19396,
+            "avg_ms": 60.6
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 406787,
+            "avg_ms": 1271.2
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 101,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 309,
+            "total_ms": 1136,
+            "avg_ms": 3.7
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 13,
+            "avg_ms": 13.1
+          }
+        }
+      },
+      {
+        "case": "eval_15_cumulative_trauma_wrist",
+        "pages": 321,
+        "seconds": 389.7,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9813,
+          "per_type": {
+            "blank": {
+              "accuracy": 0.5,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.9744,
+              "pages": 156
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 51
+            },
+            "pt_note": {
+              "accuracy": 0.9899,
+              "pages": 99
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231,
+            "tp": 6,
+            "fp": 0,
+            "fn": 1
+          },
+          "top_confusions": {
+            "deposition -> pt_note": 4,
+            "pt_note -> deposition": 1,
+            "blank -> pt_note": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0044,
+            "f1": 0.0087,
+            "tp": 1,
+            "fp": 0,
+            "fn": 227,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.6535,
+            "f1": 0.7905,
+            "tp": 149,
+            "fp": 0,
+            "fn": 79,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.652
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.865,
+            "recall": 0.6184,
+            "f1": 0.7212,
+            "tp": 141,
+            "fp": 22,
+            "fn": 87,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6167
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.98,
+            "recall": 0.6447,
+            "f1": 0.7778,
+            "tp": 147,
+            "fp": 3,
+            "fn": 81,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.6432
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.7018,
+            "f1": 0.8247,
+            "tp": 160,
+            "fp": 0,
+            "fn": 68,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7004
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9167,
+          "recall": 0.898,
+          "f1": 0.9072,
+          "tp": 44,
+          "fp": 4,
+          "fn": 5,
+          "documents_exact": 0.7551,
+          "documents_predicted": 48,
+          "documents_gold": 49
+        },
+        "ocr": {
+          "cer_mean": 0.1055,
+          "pages": 319,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0816,
+              "pages": 64
+            },
+            "fax": {
+              "cer_mean": 0.2123,
+              "pages": 68
+            },
+            "photocopy": {
+              "cer_mean": 0.0742,
+              "pages": 99
+            },
+            "rotated": {
+              "cer_mean": 0.3356,
+              "pages": 7
+            },
+            "scan": {
+              "cer_mean": 0.0754,
+              "pages": 88
+            }
+          },
+          "rotation_detected": 0.1429
+        },
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 21636,
+            "avg_ms": 67.4
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 366549,
+            "avg_ms": 1141.9
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 84,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 315,
+            "total_ms": 1254,
+            "avg_ms": 4.0
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 10,
+            "avg_ms": 10.4
+          }
+        }
+      },
+      {
+        "case": "eval_16_lumbar_strain",
+        "pages": 320,
+        "seconds": 469.1,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9812,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.9682,
+              "pages": 157
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 10
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "progress_report": {
+              "accuracy": 0.9865,
+              "pages": 74
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 58
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 8,
+            "fp": 0,
+            "fn": 0
+          },
+          "top_confusions": {
+            "deposition -> progress_report": 5,
+            "progress_report -> imaging_report": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0185,
+            "f1": 0.0364,
+            "tp": 4,
+            "fp": 0,
+            "fn": 212,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.2685,
+            "f1": 0.4234,
+            "tp": 58,
+            "fp": 0,
+            "fn": 158,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.2547
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.7722,
+            "recall": 0.2824,
+            "f1": 0.4136,
+            "tp": 61,
+            "fp": 18,
+            "fn": 155,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.2689
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.2685,
+            "f1": 0.4234,
+            "tp": 58,
+            "fp": 0,
+            "fn": 158,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.2547
+            }
+          },
+          "variant_char5": {
+            "precision": 0.9863,
+            "recall": 0.3333,
+            "f1": 0.4983,
+            "tp": 72,
+            "fp": 1,
+            "fn": 144,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3208
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9492,
+          "recall": 0.8235,
+          "f1": 0.8819,
+          "tp": 56,
+          "fp": 3,
+          "fn": 12,
+          "documents_exact": 0.7353,
+          "documents_predicted": 59,
+          "documents_gold": 68
+        },
+        "ocr": {
+          "cer_mean": 0.1547,
+          "pages": 319,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.1508,
+              "pages": 35
+            },
+            "fax": {
+              "cer_mean": 0.2161,
+              "pages": 141
+            },
+            "photocopy": {
+              "cer_mean": 0.1701,
+              "pages": 43
+            },
+            "rotated": {
+              "cer_mean": 0.1313,
+              "pages": 2
+            },
+            "scan": {
+              "cer_mean": 0.063,
+              "pages": 100
+            }
+          },
+          "rotation_detected": 0.0
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 19036,
+            "avg_ms": 59.5
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 448068,
+            "avg_ms": 1400.2
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 141,
+            "avg_ms": 0.4
+          },
+          "dedupe": {
+            "pages": 312,
+            "total_ms": 1652,
+            "avg_ms": 5.3
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 10,
+            "avg_ms": 9.9
+          }
+        }
+      },
+      {
+        "case": "eval_17_shoulder_surgery",
+        "pages": 321,
+        "seconds": 458.9,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9875,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.9839,
+              "pages": 62
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 13
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "pharmacy_log": {
+              "accuracy": 0.75,
+              "pages": 4
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "progress_report": {
+              "accuracy": 0.9907,
+              "pages": 108
+            },
+            "pt_note": {
+              "accuracy": 0.9908,
+              "pages": 109
+            }
+          },
+          "junk": {
+            "precision": 0.9412,
+            "recall": 1.0,
+            "f1": 0.9697,
+            "tp": 16,
+            "fp": 1,
+            "fn": 0
+          },
+          "top_confusions": {
+            "progress_report -> consult_note": 1,
+            "deposition -> imaging_report": 1,
+            "pt_note -> blank": 1,
+            "pharmacy_log -> consult_note": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0248,
+            "f1": 0.0483,
+            "tp": 5,
+            "fp": 0,
+            "fn": 197,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.4752,
+            "f1": 0.6443,
+            "tp": 96,
+            "fp": 0,
+            "fn": 106,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4619
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8455,
+            "recall": 0.4604,
+            "f1": 0.5962,
+            "tp": 93,
+            "fp": 17,
+            "fn": 109,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4467
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9796,
+            "recall": 0.4752,
+            "f1": 0.64,
+            "tp": 96,
+            "fp": 2,
+            "fn": 106,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4619
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.5594,
+            "f1": 0.7175,
+            "tp": 113,
+            "fp": 0,
+            "fn": 89,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.5482
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.8889,
+          "recall": 0.7742,
+          "f1": 0.8276,
+          "tp": 72,
+          "fp": 9,
+          "fn": 21,
+          "documents_exact": 0.6237,
+          "documents_predicted": 81,
+          "documents_gold": 93
+        },
+        "ocr": {
+          "cer_mean": 0.1471,
+          "pages": 317,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0014,
+              "pages": 6
+            },
+            "fax": {
+              "cer_mean": 0.2779,
+              "pages": 115
+            },
+            "photocopy": {
+              "cer_mean": 0.026,
+              "pages": 77
+            },
+            "rotated": {
+              "cer_mean": 0.3163,
+              "pages": 14
+            },
+            "scan": {
+              "cer_mean": 0.1064,
+              "pages": 119
+            }
+          },
+          "rotation_detected": 0.3571
+        },
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 19413,
+            "avg_ms": 60.5
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 438093,
+            "avg_ms": 1364.8
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 101,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 304,
+            "total_ms": 1135,
+            "avg_ms": 3.7
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 10,
+            "avg_ms": 9.8
+          }
+        }
+      },
+      {
+        "case": "eval_18_cumulative_trauma_wrist",
+        "pages": 320,
+        "seconds": 460.5,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9781,
+          "per_type": {
+            "blank": {
+              "accuracy": 0.5,
+              "pages": 4
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.976,
+              "pages": 125
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 5
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 0.6667,
+              "pages": 3
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 7
+            },
+            "progress_report": {
+              "accuracy": 0.9917,
+              "pages": 120
+            },
+            "pt_note": {
+              "accuracy": 1.0,
+              "pages": 50
+            },
+            "urgent_care_note": {
+              "accuracy": 1.0,
+              "pages": 2
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333,
+            "tp": 14,
+            "fp": 0,
+            "fn": 2
+          },
+          "top_confusions": {
+            "deposition -> pharmacy_log": 2,
+            "progress_report -> imaging_report": 1,
+            "blank -> pt_note": 1,
+            "deposition -> pt_note": 1,
+            "blank -> progress_report": 1,
+            "pharmacy_log -> deposition": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0046,
+            "f1": 0.0091,
+            "tp": 1,
+            "fp": 0,
+            "fn": 217,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 0.9863,
+            "recall": 0.3303,
+            "f1": 0.4948,
+            "tp": 72,
+            "fp": 1,
+            "fn": 146,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3272
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.8023,
+            "recall": 0.3165,
+            "f1": 0.4539,
+            "tp": 69,
+            "fp": 17,
+            "fn": 149,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3134
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 0.9863,
+            "recall": 0.3303,
+            "f1": 0.4948,
+            "tp": 72,
+            "fp": 1,
+            "fn": 146,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3272
+            }
+          },
+          "variant_char5": {
+            "precision": 0.9885,
+            "recall": 0.3945,
+            "f1": 0.5639,
+            "tp": 86,
+            "fp": 1,
+            "fn": 132,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3917
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.8305,
+          "recall": 0.7,
+          "f1": 0.7597,
+          "tp": 49,
+          "fp": 10,
+          "fn": 21,
+          "documents_exact": 0.4857,
+          "documents_predicted": 59,
+          "documents_gold": 70
+        },
+        "ocr": {
+          "cer_mean": 0.1262,
+          "pages": 318,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0025,
+              "pages": 4
+            },
+            "fax": {
+              "cer_mean": 0.2,
+              "pages": 159
+            },
+            "photocopy": {
+              "cer_mean": 0.1107,
+              "pages": 58
+            },
+            "rotated": {
+              "cer_mean": 0.3641,
+              "pages": 7
+            },
+            "scan": {
+              "cer_mean": 0.0197,
+              "pages": 97
+            }
+          },
+          "rotation_detected": 0.2857
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 19471,
+            "avg_ms": 60.8
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 439920,
+            "avg_ms": 1374.8
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 95,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 306,
+            "total_ms": 893,
+            "avg_ms": 2.9
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 13,
+            "avg_ms": 13.5
+          }
+        }
+      },
+      {
+        "case": "eval_19_lumbar_strain",
+        "pages": 321,
+        "seconds": 326.1,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9907,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 0.9935,
+              "pages": 155
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "fax_cover": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 2
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 31
+            },
+            "pt_note": {
+              "accuracy": 0.9835,
+              "pages": 121
+            }
+          },
+          "junk": {
+            "precision": 0.8333,
+            "recall": 1.0,
+            "f1": 0.9091,
+            "tp": 5,
+            "fp": 1,
+            "fn": 0
+          },
+          "top_confusions": {
+            "pt_note -> pharmacy_log": 2,
+            "deposition -> blank": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0091,
+            "f1": 0.018,
+            "tp": 2,
+            "fp": 0,
+            "fn": 218,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.7682,
+            "f1": 0.8689,
+            "tp": 169,
+            "fp": 0,
+            "fn": 51,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7661
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.893,
+            "recall": 0.7591,
+            "f1": 0.8206,
+            "tp": 167,
+            "fp": 20,
+            "fn": 53,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7569
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.7682,
+            "f1": 0.8689,
+            "tp": 169,
+            "fp": 0,
+            "fn": 51,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.7661
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.8136,
+            "f1": 0.8972,
+            "tp": 179,
+            "fp": 0,
+            "fn": 41,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.8119
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.9623,
+          "recall": 0.7969,
+          "f1": 0.8718,
+          "tp": 51,
+          "fp": 2,
+          "fn": 13,
+          "documents_exact": 0.6562,
+          "documents_predicted": 53,
+          "documents_gold": 64
+        },
+        "ocr": {
+          "cer_mean": 0.1188,
+          "pages": 321,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.0039,
+              "pages": 32
+            },
+            "fax": {
+              "cer_mean": 0.2369,
+              "pages": 40
+            },
+            "photocopy": {
+              "cer_mean": 0.0673,
+              "pages": 94
+            },
+            "rotated": {
+              "cer_mean": 0.0792,
+              "pages": 8
+            },
+            "scan": {
+              "cer_mean": 0.1434,
+              "pages": 155
+            }
+          },
+          "rotation_detected": 0.375
+        },
+        "stages": {
+          "ingest": {
+            "pages": 321,
+            "total_ms": 18632,
+            "avg_ms": 58.0
+          },
+          "ocr": {
+            "pages": 321,
+            "total_ms": 306386,
+            "avg_ms": 954.5
+          },
+          "classify": {
+            "pages": 321,
+            "total_ms": 77,
+            "avg_ms": 0.2
+          },
+          "dedupe": {
+            "pages": 315,
+            "total_ms": 819,
+            "avg_ms": 2.6
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 7,
+            "avg_ms": 6.8
+          }
+        }
+      },
+      {
+        "case": "eval_20_shoulder_surgery",
+        "pages": 320,
+        "seconds": 356.0,
+        "ocr_cached": false,
+        "classify": {
+          "accuracy": 0.9938,
+          "per_type": {
+            "blank": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "consult_note": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "cover_sheet": {
+              "accuracy": 1.0,
+              "pages": 1
+            },
+            "deposition": {
+              "accuracy": 1.0,
+              "pages": 31
+            },
+            "er_note": {
+              "accuracy": 1.0,
+              "pages": 8
+            },
+            "fax_cover": {
+              "accuracy": 0.8889,
+              "pages": 9
+            },
+            "imaging_report": {
+              "accuracy": 1.0,
+              "pages": 3
+            },
+            "pharmacy_log": {
+              "accuracy": 1.0,
+              "pages": 6
+            },
+            "privacy_notice": {
+              "accuracy": 1.0,
+              "pages": 4
+            },
+            "progress_report": {
+              "accuracy": 1.0,
+              "pages": 106
+            },
+            "pt_note": {
+              "accuracy": 0.993,
+              "pages": 143
+            }
+          },
+          "junk": {
+            "precision": 1.0,
+            "recall": 0.9474,
+            "f1": 0.973,
+            "tp": 18,
+            "fp": 0,
+            "fn": 1
+          },
+          "top_confusions": {
+            "fax_cover -> pharmacy_log": 1,
+            "pt_note -> pharmacy_log": 1
+          }
+        },
+        "dedupe": {
+          "baseline_exact_hash": {
+            "precision": 1.0,
+            "recall": 0.0202,
+            "f1": 0.0396,
+            "tp": 4,
+            "fp": 0,
+            "fn": 194,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.0
+            }
+          },
+          "main": {
+            "precision": 1.0,
+            "recall": 0.3687,
+            "f1": 0.5387,
+            "tp": 73,
+            "fp": 0,
+            "fn": 125,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3557
+            }
+          },
+          "ablation_no_date_guard": {
+            "precision": 0.587,
+            "recall": 0.2727,
+            "f1": 0.3724,
+            "tp": 54,
+            "fp": 38,
+            "fn": 144,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.2577
+            }
+          },
+          "ablation_no_page_guard": {
+            "precision": 1.0,
+            "recall": 0.3687,
+            "f1": 0.5387,
+            "tp": 73,
+            "fp": 0,
+            "fn": 125,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.3557
+            }
+          },
+          "variant_char5": {
+            "precision": 1.0,
+            "recall": 0.4394,
+            "f1": 0.6105,
+            "tp": 87,
+            "fp": 0,
+            "fn": 111,
+            "recall_by_kind": {
+              "exact": 1.0,
+              "near": 0.4278
+            }
+          }
+        },
+        "segment": {
+          "precision": 0.963,
+          "recall": 0.7429,
+          "f1": 0.8387,
+          "tp": 78,
+          "fp": 3,
+          "fn": 27,
+          "documents_exact": 0.6286,
+          "documents_predicted": 81,
+          "documents_gold": 105
+        },
+        "ocr": {
+          "cer_mean": 0.1416,
+          "pages": 316,
+          "cer_by_noise": {
+            "clean": {
+              "cer_mean": 0.1482,
+              "pages": 33
+            },
+            "fax": {
+              "cer_mean": 0.2459,
+              "pages": 143
+            },
+            "photocopy": {
+              "cer_mean": 0.0387,
+              "pages": 87
+            },
+            "rotated": {
+              "cer_mean": 0.3079,
+              "pages": 8
+            },
+            "scan": {
+              "cer_mean": 0.0253,
+              "pages": 53
+            }
+          },
+          "rotation_detected": 0.625
+        },
+        "stages": {
+          "ingest": {
+            "pages": 320,
+            "total_ms": 16511,
+            "avg_ms": 51.6
+          },
+          "ocr": {
+            "pages": 320,
+            "total_ms": 338474,
+            "avg_ms": 1057.7
+          },
+          "classify": {
+            "pages": 320,
+            "total_ms": 81,
+            "avg_ms": 0.3
+          },
+          "dedupe": {
+            "pages": 302,
+            "total_ms": 803,
+            "avg_ms": 2.7
+          },
+          "segment": {
+            "pages": 1,
+            "total_ms": 9,
+            "avg_ms": 9.4
+          }
+        }
+      }
+    ]
+  }
+}

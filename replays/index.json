@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ci_30-20261219-062026-cc15",
+    "case_id": "ci_30",
+    "ocr_engine": "tesseract",
+    "pages": 30,
+    "events": 512,
+    "images": true,
+    "label": "ci_30 · Claude (claude-opus-5-5)"
+  },
+  {
+    "id": "ci_30-20261218-031315-4943",
+    "case_id": "ci_30",
+    "ocr_engine": "tesseract",
+    "pages": 30,
+    "events": 349,
+    "images": true,
+    "label": "ci_30 · rules only, no API key"
+  }
+]
